@@ -1,9 +1,26 @@
 // Configuration
 @import "bootstrap/scss/functions";
 
+$text: rgb(15, 10, 10);
+$background: rgb(250, 247, 247);
+$primary: rgb(113, 33, 33);
+$secondary: rgb(204, 188, 177);
+$accent: rgb(180, 160, 142);
+
 
 @import "bootstrap/scss/variables";
 //@import "bootstrap/scss/variables-dark";
+
+$theme-colors: (
+  "primary":    $primary,
+  "secondary":  $secondary,
+  "success":    $accent,
+  "warning":    $warning,
+  "danger":     $danger,
+  "light":      $light,
+  "dark":       $dark,
+  "text": $text);
+  
 @import "bootstrap/scss/maps";
 @import "bootstrap/scss/mixins";
 @import "bootstrap/scss/utilities";
